@@ -1,0 +1,755 @@
+/* style.css - Pawsome Pals Rescue */
+
+/* Basic reset for consistent look */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Comic Sans MS', 'Arial Rounded MT Bold', sans-serif; /* A cute, friendly font! */
+    line-height: 1.6;
+    color: #333;
+    background-color: #ffe6f2; /* A lovely light pink background */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Make sure the footer stays at the bottom */
+}
+
+.container {
+    width: 90%;
+    max-width: 960px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff; /* White content boxes */
+    border-radius: 15px; /* Rounded corners for cuteness */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* A soft shadow */
+}
+
+/* Header Styling */
+header {
+    background-color: #ff99cc; /* A bright pink header */
+    color: white;
+    padding: 1rem 0;
+    text-align: center;
+    border-bottom: 5px solid #ff66b2; /* A darker pink line */
+}
+
+header h1 {
+    font-size: 2.8rem; /* Big friendly title */
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #ffccdd; /* Lighter pink for navigation */
+    padding: 0.8rem 0;
+    text-align: center;
+    border-radius: 10px; /* Rounded navigation */
+    margin: 15px auto;
+    width: 90%;
+    max-width: 960px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex; /* Makes navigation links go in a row */
+    justify-content: center; /* Centers them */
+    flex-wrap: wrap; /* Allows links to wrap on smaller screens */
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #800040; /* Dark pink link color */
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 8px 12px;
+    border-radius: 8px; /* Rounded buttons for links */
+    transition: background-color 0.3s ease, color 0.3s ease; /* Smooth transition on hover */
+}
+
+nav ul li a:hover,
+nav ul li a.active { /* 'active' class for current page */
+    background-color: #ff66b2; /* Hover background color */
+    color: white;
+}
+
+/* Main Content Styling */
+main {
+    flex-grow: 1; /* Makes main content take up available space */
+    padding-bottom: 20px; /* Space above footer */
+}
+
+h2 {
+    color: #ff66b2; /* Pink headings */
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+h3 {
+    color: #800040; /* Darker pink subheadings */
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 15px;
+    text-align: justify; /* Even text edges */
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block; /* Centers images if they are block elements */
+    margin: 15px auto;
+    border-radius: 10px; /* Rounded corners for images */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Specific elements for "Adoptable Animals" */
+.animal-card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Responsive grid */
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.animal-card {
+    background-color: #fff0f5; /* Lightest pink background for cards */
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.animal-card:hover {
+    transform: translateY(-5px); /* Cute hover effect */
+}
+
+.animal-card h3 {
+    color: #ff66b2;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.animal-card p {
+    font-size: 0.95rem;
+    color: #555;
+    text-align: center;
+}
+
+.animal-card img {
+    width: 100%;
+    height: 200px; /* Fixed height for consistent look */
+    object-fit: cover; /* Crops image nicely */
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #ff66b2;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px; /* Super rounded button! */
+    text-decoration: none;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #e65c9f;
+}
+
+/* Lists */
+ul.fancy-list {
+    list-style: none; /* Remove default bullet */
+    padding-left: 0;
+}
+
+ul.fancy-list li {
+    background-color: #fff0f5; /* Lightest pink for list items */
+    margin-bottom: 10px;
+    padding: 10px 15px;
+    border-left: 5px solid #ff99cc; /* Pink border on the left */
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+}
+
+ul.fancy-list li::before {
+    content: '💖 '; /* Cute heart bullet! */
+    margin-right: 10px;
+    font-size: 1.2em;
+}
+
+/* Forms */
+form {
+    background-color: #fff0f5;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #800040;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+    width: calc(100% - 20px); /* Adjust for padding */
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ffccdd;
+    border-radius: 8px;
+    font-family: 'Comic Sans MS', sans-serif;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form textarea:focus {
+    border-color: #ff66b2;
+}
+
+form textarea {
+    resize: vertical; /* Allow vertical resizing */
+    min-height: 100px;
+}
+
+form button {
+    background-color: #ff66b2;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+}
+
+form button:hover {
+    background-color: #e65c9f;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #ff99cc;
+    color: white;
+    text-align: center;
+    padding: 1.2rem 0;
+    margin-top: 40px; /* Space above footer */
+    border-top: 5px solid #ff66b2;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column; /* Stack navigation links on small screens */
+    }
+
+    nav ul li {
+        margin: 5px 0;
+    }
+
+    .container, nav {
+        width: 95%;
+        margin: 10px auto;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawsome Pals Rescue - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Link to a cute Google Font if you want! Uncomment and replace below -->
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet"> -->
+    <style>
+        /* If you want to use Pacifico font for h1, add this: */
+        /* header h1 { font-family: 'Pacifico', cursive; } */
+    </style>
+</head>
+<body>
+    <header>
+        <h1>💖 Pawsome Pals Rescue 💖</h1>
+        <p>Helping furry friends find their forever homes!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="animals.html">Adoptable Animals</a></li>
+            <li><a href="volunteer.html">How to Help</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="success.html">Success Stories</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="container">
+            <h2>Welcome to Our Happy Home!</h2>
+            <img src="images/placeholder-animal.jpg" alt="Cute Animal" style="max-width: 600px;">
+            <p>
+                Hi there, future animal lover! At Pawsome Pals Rescue, we believe every wagging tail and happy purr deserves a loving family. We work tirelessly to rescue, rehabilitate, and rehome animals in need. From tiny kittens to playful puppies, gentle older dogs, and curious cats, we have so many wonderful friends waiting to meet you!
+            </p>
+            <p>
+                Explore our site to meet our adoptable pals, learn how you can become a volunteer superhero, or simply spread the word about our mission. Every little bit helps us save more lives!
+            </p>
+            <a href="animals.html" class="button">Meet Our Adoptable Pals!</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Pawsome Pals Rescue. All rights reserved. Made with love! 🐾</p>
+    </footer>
+</body>
+</html>
+File 3: about.html (About Us Page)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawsome Pals Rescue - About Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>💖 Pawsome Pals Rescue 💖</h1>
+        <p>Helping furry friends find their forever homes!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About Us</a></li>
+            <li><a href="animals.html">Adoptable Animals</a></li>
+            <li><a href="volunteer.html">How to Help</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="success.html">Success Stories</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="container">
+            <h2>Our Story: A Tail of Love!</h2>
+            <img src="images/placeholder-animal.jpg" alt="Pals playing together" style="max-width: 500px;">
+            <p>
+                Pawsome Pals Rescue started with a dream to give every animal a chance at a happy life. Our founder, a passionate animal advocate, saw the need for a loving space where animals could heal, grow, and wait for their perfect match. Since then, we've grown into a bustling community of volunteers, foster families, and supporters, all united by our love for animals!
+            </p>
+            <h3>Our Mission</h3>
+            <ul class="fancy-list">
+                <li>To rescue neglected, abused, and abandoned animals.</li>
+                <li>To provide them with safe shelter, nutritious food, and veterinary care.</li>
+                <li>To find them permanent, loving homes through our adoption program.</li>
+                <li>To educate the community about responsible pet ownership.</li>
+            </ul>
+            <p>
+                We believe that every animal deserves kindness and a family that will cherish them. Join us in making a difference!
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Pawsome Pals Rescue. All rights reserved. Made with love! 🐾</p>
+    </footer>
+</body>
+</html>
+File 4: animals.html (Adoptable Animals Page)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawsome Pals Rescue - Adoptable Animals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>💖 Pawsome Pals Rescue 💖</h1>
+        <p>Helping furry friends find their forever homes!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="animals.html" class="active">Adoptable Animals</a></li>
+            <li><a href="volunteer.html">How to Help</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="success.html">Success Stories</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="container">
+            <h2>Meet Our Adorable Adoptable Pals!</h2>
+            <p style="text-align: center;">Click on a friend to learn more about them!</p>
+
+            <div class="animal-card-grid">
+                <!-- Animal Card 1 -->
+                <div class="animal-card">
+                    <img src="images/placeholder-animal.jpg" alt="Buddy the Dog">
+                    <h3>Buddy</h3>
+                    <p>Breed: Golden Retriever Mix</p>
+                    <p>Age: 2 years old</p>
+                    <p>Buddy is a super friendly dog who loves to play fetch and cuddle! He's great with kids and other pets.</p>
+                    <a href="#" class="button">Adopt Buddy!</a>
+                </div>
+
+                <!-- Animal Card 2 -->
+                <div class="animal-card">
+                    <img src="images/placeholder-animal.jpg" alt="Whiskers the Cat">
+                    <h3>Whiskers</h3>
+                    <p>Breed: Domestic Shorthair</p>
+                    <p>Age: 1 year old</p>
+                    <p>Whiskers is a curious and playful cat who enjoys sunbathing and chasing toys. She's looking for a calm home.</p>
+                    <a href="#" class="button">Adopt Whiskers!</a>
+                </div>
+
+                <!-- Animal Card 3 -->
+                <div class="animal-card">
+                    <img src="images/placeholder-animal.jpg" alt="Pip the Rabbit">
+                    <h3>Pip</h3>
+                    <p>Breed: Mini Lop</p>
+                    <p>Age: 6 months old</p>
+                    <p>Pip is a fluffy little bunny who loves carrots and gentle pets. He'd make a wonderful quiet companion.</p>
+                    <a href="#" class="button">Adopt Pip!</a>
+                </div>
+
+                <!-- Animal Card 4 -->
+                <div class="animal-card">
+                    <img src="images/placeholder-animal.jpg" alt="Rosie the Puppy">
+                    <h3>Rosie</h3>
+                    <p>Breed: Beagle Mix</p>
+                    <p>Age: 4 months old</p>
+                    <p>Rosie is a bouncy, energetic puppy ready for adventure! She needs a family that loves walks and playtime.</p>
+                    <a href="#" class="button">Adopt Rosie!</a>
+                </div>
+            </div>
+
+            <p style="text-align: center; margin-top: 30px;">
+                These are just a few of our lovely friends! Check back often, as new animals are always arriving.
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Pawsome Pals Rescue. All rights reserved. Made with love! 🐾</p>
+    </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawsome Pals Rescue - How to Help</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>💖 Pawsome Pals Rescue 💖</h1>
+        <p>Helping furry friends find their forever homes!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="animals.html">Adoptable Animals</a></li>
+            <li><a href="volunteer.html" class="active">How to Help</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="success.html">Success Stories</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="container">
+            <h2>Be a Hero: Ways You Can Help!</h2>
+            <img src="images/placeholder-animal.jpg" alt="Volunteer with animals" style="max-width: 500px;">
+            <p>
+                We can't do what we do without amazing people like you! There are so many ways to lend a paw and make a real difference in an animal's life.
+            </p>
+            <h3>Volunteer Your Time</h3>
+            <p>
+                Our volunteers are the heart of Pawsome Pals! You can help with:
+            </p>
+            <ul class="fancy-list">
+                <li>**Animal Care:** Feeding, walking, playing, and cuddling our residents.</li>
+                <li>**Cleaning:** Keeping our shelter sparkling clean and cozy.</li>
+                <li>**Events:** Helping out at adoption events, fundraisers, and community outreach.</li>
+                <li>**Fostering:** Opening your home to an animal in need, giving them a temporary loving space.</li>
+            </ul>
+            <p>
+                Ready to join our team? Fill out our volunteer application form on the <a href="contact.html">Contact Us</a> page!
+            </p>
+            <h3>Other Ways to Support Us</h3>
+            <ul class="fancy-list">
+                <li>**Donate:** Every dollar helps us provide food, medical care, and shelter. Visit our <a href="donate.html">Donate page</a>!</li>
+                <li>**Share Our Story:** Spread the word on social media!</li>
+                <li>**Adopt:** Give one of our wonderful animals a forever home!</li>
+                <li>**Amazon Wishlist:** Purchase items directly from our wishlist to help our pals.</li>
+            </ul>
+            <p>
+                Thank you for considering helping Pawsome Pals Rescue. Together, we can create more happy endings!
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Pawsome Pals Rescue. All rights reserved. Made with love! 🐾</p>
+    </footer>
+</body>
+</html>
+File 6: donate.html (Donate Page)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawsome Pals Rescue - Donate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>💖 Pawsome Pals Rescue 💖</h1>
+        <p>Helping furry friends find their forever homes!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="animals.html">Adoptable Animals</a></li>
+            <li><a href="volunteer.html">How to Help</a></li>
+            <li><a href="donate.html" class="active">Donate</a></li>
+            <li><a href="success.html">Success Stories</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="container">
+            <h2>Your Support Makes Tails Wag!</h2>
+            <img src="images/placeholder-animal.jpg" alt="Donation impact" style="max-width: 500px;">
+            <p>
+                Every single donation, no matter how small, helps us continue our life-saving work. Your generosity goes directly to providing essential care for animals in need.
+            </p>
+            <h3>Where Your Donation Goes:</h3>
+            <ul class="fancy-list">
+                <li>**Food & Shelter:** Keeping bellies full and beds warm.</li>
+                <li>**Medical Care:** Vaccinations, spay/neuter surgeries, and emergency treatments.</li>
+                <li>**Training & Enrichment:** Helping animals become ready for their new homes.</li>
+                <li>**Rescue Operations:** Saving animals from difficult situations.</li>
+            </ul>
+            <p style="text-align: center;">
+                **Imagine:**
+                <ul>
+                    <li>💖 $10 can provide a warm blanket for a chilly pup.</li>
+                    <li>💖 $25 can feed a cat for a week.</li>
+                    <li>💖 $50 can cover a vaccine for a new rescue.</li>
+                    <li>💖 $100 can help with an emergency vet visit!</li>
+                </ul>
+            </p>
+
+            <p style="text-align: center;">Ready to make a difference? Choose your way to donate!</p>
+
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="#" class="button" style="margin-right: 15px;">Donate via PayPal (Placeholder)</a>
+                <a href="#" class="button">Donate Monthly (Placeholder)</a>
+            </div>
+
+            <p style="text-align: center; margin-top: 30px;">
+                Pawsome Pals Rescue is a registered non-profit organization, and your donations are tax-deductible. Thank you for your kindness!
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Pawsome Pals Rescue. All rights reserved. Made with love! 🐾</p>
+    </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawsome Pals Rescue - Success Stories</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>💖 Pawsome Pals Rescue 💖</h1>
+        <p>Helping furry friends find their forever homes!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="animals.html">Adoptable Animals</a></li>
+            <li><a href="volunteer.html">How to Help</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="success.html" class="active">Success Stories</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="container">
+            <h2>Happy Tails: Our Success Stories!</h2>
+            <p style="text-align: center;">
+                There's nothing we love more than seeing our rescued animals thriving in their new homes. Here are just a few of our happy endings!
+            </p>
+
+            <div class="animal-card-grid">
+                <!-- Success Story 1 -->
+                <div class="animal-card">
+                    <img src="images/placeholder-animal.jpg" alt="Luna with new family">
+                    <h3>Luna's New Adventure!</h3>
+                    <p>Luna, a shy calico cat, found her purr-fect family with the Johnsons. She now spends her days bird-watching and cuddling on the sofa!</p>
+                    <p>_Adopted: March 2023_</p>
+                </div>
+
+                <!-- Success Story 2 -->
+                <div class="animal-card">
+                    <img src="images/placeholder-animal.jpg" alt="Max playing in park">
+                    <h3>Max's Zoomies!</h3>
+                    <p>Max, a lively Jack Russell mix, was adopted by a family who loves hiking as much as he does! He's always ready for an outdoor adventure.</p>
+                    <p>_Adopted: June 2022_</p>
+                </div>
+
+                <!-- Success Story 3 -->
+                <div class="animal-card">
+                    <img src="images/placeholder-animal.jpg" alt="Rocky sleeping soundly">
+                    <h3>Rocky's Cozy Retirement</h3>
+                    <p>Sweet old Rocky found his forever home with a kind couple who spoil him with soft beds and gentle walks. He's loving his golden years!</p>
+                    <p>_Adopted: December 2021_</p>
+                </div>
+            </div>
+
+            <p style="text-align: center; margin-top: 30px;">
+                These stories are possible because of our amazing adopters and supporters. Thank you for helping us create more happy tails!
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Pawsome Pals Rescue. All rights reserved. Made with love! 🐾</p>
+    </footer>
+</body>
+</html>
+File 8: contact.html (Contact Us Page)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawsome Pals Rescue - Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>💖 Pawsome Pals Rescue 💖</h1>
+        <p>Helping furry friends find their forever homes!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="animals.html">Adoptable Animals</a></li>
+            <li><a href="volunteer.html">How to Help</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="success.html">Success Stories</a></li>
+            <li><a href="contact.html" class="active">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="container">
+            <h2>Get in Touch with Our Pawsome Team!</h2>
+            <p style="text-align: center;">
+                Have a question, want to volunteer, or just want to say hello? We'd love to hear from you!
+            </p>
+
+            <form action="#" method="POST"> <!-- action="#" means it won't submit anywhere for now -->
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="user_name" required>
+
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="user_email" required>
+
+                <label for="subject">Subject:</label>
+                <input type="text" id="subject" name="email_subject" required>
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="user_message" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+
+            <h3>Our Location & Hours:</h3>
+            <p style="text-align: center;">
+                **Pawsome Pals Rescue Headquarters**<br>
+                123 Pet Lane, Animal City, PA 12345<br>
+                Phone: (555) 123-PAWS<br>
+                Email: info@pawsomepals.org
+            </p>
+            <p style="text-align: center;">
+                **Adoption Hours:**<br>
+                Tuesday - Sunday: 11:00 AM - 4:00 PM<br>
+                Monday: Closed
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Pawsome Pals Rescue. All rights reserved. Made with love! 🐾</p>
+    </footer>
+</body>
+</html>
